@@ -1,0 +1,9 @@
+DESPLIEGUE RECOMENDADO
+
+1. Descomprime este ZIP.
+2. Sube el contenido a GitHub.
+3. Importa el repositorio en Netlify.
+4. Añade las variables de entorno.
+5. Publica.
+
+NO uses solo drag-and-drop de la carpeta dist si quieres Stripe Functions, webhook y panel admin.
